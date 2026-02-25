@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaziax – Smart Logistics Robot</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+/* RESET */
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Montserrat',sans-serif;}
+body{background:#0b1020;color:#fff;overflow-x:hidden;scroll-behavior:smooth;}
+
+/* GLASS EFFECT */
+.glass{backdrop-filter:blur(12px);background:rgba(11,16,32,0.5);}
+
+/* NAVBAR */
+.navbar{position:fixed;top:0;width:100%;padding:15px 30px;display:flex;justify-content:space-between;align-items:center;z-index:1000;transition:0.3s;}
+.logo{color:#4fd1ff;font-weight:700;letter-spacing:2px;font-size:1.5rem;}
+.navbar nav a{color:white;margin-left:20px;text-decoration:none;transition:0.3s;cursor:pointer;}
+.navbar nav a:hover{color:#4fd1ff}
+
+/* HERO */
+.hero{height:100vh;background:linear-gradient(rgba(11,16,32,0.85), rgba(11,16,32,0.9)),url("https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg") center/cover no-repeat;display:flex;justify-content:center;align-items:center;text-align:center;overflow:hidden;position:relative;}
+.hero h1{font-size:4rem;color:#4fd1ff;text-shadow:0 0 25px rgba(79,209,255,0.6);animation:float 3s ease-in-out infinite alternate;}
+.hero p{margin-top:15px;font-size:1.2rem;color:#ddd;animation:fadeUp 2s ease forwards;opacity:0;}
+.btn{display:inline-block;padding:14px 32px;margin-top:20px;background:#4fd1ff;color:#0b1020;border-radius:40px;text-decoration:none;font-weight:600;transition:0.4s;}
+.btn:hover{box-shadow:0 0 35px rgba(79,209,255,0.9),0 0 60px rgba(79,209,255,0.6);transform:translateY(-4px) scale(1.06);}
+
+/* SECTIONS */
+.section{padding:120px 20px;max-width:1200px;margin:auto;text-align:center;position:relative;}
+.dark{background:#070b16;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px;margin-top:50px;}
+
+/* CARDS */
+.card{background:#101735;padding:30px;border-radius:18px;opacity:0;transform:translateY(50px);transition:0.6s cubic-bezier(0.6,0.2,0.1,1);box-shadow:0 0 10px rgba(79,209,255,0.1);}
+.card:hover{transform:translateY(-10px) scale(1.04);box-shadow:0 20px 50px rgba(79,209,255,0.3);}
+
+/* VIDEO */
+.video-wrapper{position:relative;padding-top:56.25%;border-radius:20px;overflow:hidden;margin:40px auto 0;max-width:950px;background:#000;box-shadow:0 0 25px rgba(79,209,255,0.3);transition:0.5s;}
+.video-wrapper:hover{transform:scale(1.02);box-shadow:0 0 60px rgba(79,209,255,0.5);}
+.video-wrapper iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+
+/* FAQ */
+.faq{max-width:750px;margin:auto;text-align:left;}
+.faq-item{background:#101735;padding:20px 25px;border-radius:14px;margin:12px 0;transition:0.3s;opacity:0;transform:translateY(40px);}
+.faq-item:hover{transform:translateY(-5px) scale(1.02);box-shadow:0 15px 35px rgba(79,209,255,0.2);}
+
+/* FOOTER */
+.footer{text-align:center;padding:30px;background:#070b16;color:#aaa;}
+
+/* REVEAL ANIMATIONS */
+.reveal.active,.card.active,.faq-item.active,.hero p.active,.btn.active{opacity:1;transform:translateY(0);}
+@keyframes float{0%{transform:translateY(0px);}100%{transform:translateY(-20px);}}
+@keyframes fadeUp{0%{opacity:0;transform:translateY(20px);}100%{opacity:1;transform:translateY(0);}}
+</style>
+</head>
+<body>
+
+<header class="navbar glass">
+  <div class="logo">KAZIAX</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#demo">Demo</a>
+    <a href="#about">About</a>
+    <a href="#features">Functions</a>
+    <a href="#tech">Technology</a>
+    <a href="#architecture">Architecture</a>
+    <a href="#usecases">Use Cases</a>
+    <a href="#team">Team</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1 class="reveal">Kaziax</h1>
+    <p class="reveal">Autonomous robot redefining logistics, transport & public services.</p>
+    <a href="#demo" class="btn reveal">Watch the Demo</a>
+  </div>
+</section>
+
+<section id="demo" class="section reveal">
+  <h2>Product Demo</h2>
+  <p>Experience Kaziax in action through our concept video.</p>
+  <div class="video-wrapper">
+    <iframe src="https://www.youtube.com/embed/AQnWViSKYU0?rel=0&modestbranding=1" title="Kaziax Demo Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+</section>
+
+<section id="about" class="section reveal">
+  <h2>About Kaziax</h2>
+  <p>Kaziax is a next-generation autonomous robot designed to support logistics, transport systems and public services. It combines AI, real-time sensors and human-friendly interaction to assist people in complex environments.</p>
+</section>
+
+<section id="features" class="section dark reveal">
+  <h2>Key Features</h2>
+  <div class="grid">
+    <div class="card reveal">Autonomous Navigation – Real-time obstacle detection and dynamic route planning.</div>
+    <div class="card reveal">Logistics Automation – Efficient transport of packages in warehouses and hospitals.</div>
+    <div class="card reveal">Human Interaction – Voice commands and visual feedback for intuitive use.</div>
+  </div>
+</section>
+
+<section id="tech" class="section reveal">
+  <h2>Technology Stack</h2>
+  <div class="grid">
+    <div class="card reveal">AI & Computer Vision</div>
+    <div class="card reveal">LIDAR & Proximity Sensors</div>
+    <div class="card reveal">Autonomous Navigation System</div>
+    <div class="card reveal">Cloud Monitoring</div>
+  </div>
+</section>
+
+<section id="architecture" class="section reveal">
+  <h2>Architecture</h2>
+  <p>Kaziax is built on a modular hardware and software architecture for scalability, reliability, and maintainability.</p>
+  <div class="grid">
+    <div class="card reveal">
+      <h3>Core System</h3>
+      <p>Handles AI, navigation, and overall system control.</p>
+    </div>
+    <div class="card reveal">
+      <h3>Sensors Module</h3>
+      <p>LIDAR, cameras, and environmental sensors for real-time perception.</p>
+    </div>
+    <div class="card reveal">
+      <h3>Power & Actuators</h3>
+      <p>Battery management and motor control for autonomous mobility.</p>
+    </div>
+    <div class="card reveal">
+      <h3>Communication</h3>
+      <p>Wireless modules and cloud connectivity for monitoring and updates.</p>
+    </div>
+  </div>
+</section>
+
+<section id="usecases" class="section dark reveal">
+  <h2>Real Use Cases</h2>
+  <div class="grid">
+    <div class="card reveal">🏥 Hospitals – Deliver medical equipment</div>
+    <div class="card reveal">🏬 Warehouses – Optimize logistics</div>
+    <div class="card reveal">🚉 Stations – Guide passengers</div>
+    <div class="card reveal">🏙️ Smart Cities – Assist citizens</div>
+  </div>
+</section>
+
+<section id="team" class="section reveal">
+  <h2>Our Team</h2>
+  <p>A multidisciplinary team of students passionate about robotics, AI and design.</p>
+  <div class="grid">
+    <div class="card reveal">Project Lead</div>
+    <div class="card reveal">Robotics Engineer</div>
+    <div class="card reveal">AI Developer</div>
+    <div class="card reveal">UX Designer</div>
+  </div>
+</section>
+
+<section id="faq" class="section dark reveal">
+  <h2>FAQ</h2>
+  <div class="faq">
+    <div class="faq-item reveal">
+      <h4>Is Kaziax autonomous?</h4>
+      <p>Yes, Kaziax can operate autonomously with minimal human supervision.</p>
+    </div>
+    <div class="faq-item reveal">
+      <h4>Can Kaziax work with humans?</h4>
+      <p>Yes, it is designed to assist humans and collaborate safely.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>School Project – Kaziax © 2026</p>
+</footer>
+
+<script>
+// Scroll Reveal avec Stagger et animations
+const reveals = document.querySelectorAll(".reveal, .card, .faq-item, .hero p, .btn");
+const revealOnScroll = () => {
+  const windowHeight = window.innerHeight;
+  const elementVisible = 120;
+  reveals.forEach((el, index) => {
+    const top = el.getBoundingClientRect().top;
+    if(top < windowHeight - elementVisible){
+      el.style.transitionDelay = `${index*0.15}s`;
+      el.classList.add("active");
+    }
+  });
+};
+window.addEventListener("scroll", revealOnScroll);
+window.addEventListener("load", revealOnScroll);
+
+// Smooth scroll pour navbar
+document.querySelectorAll(".navbar nav a").forEach(a=>{
+  a.addEventListener("click", e=>{
+    e.preventDefault();
+    const target = document.querySelector(a.getAttribute("href"));
+    if(target) target.scrollIntoView({behavior:"smooth"});
+  });
+});
+</script>
+
+</body>
+</html>
